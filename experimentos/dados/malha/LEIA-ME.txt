@@ -1,0 +1,5 @@
+Malha de estados brasileiros (27 UFs), GeoJSON.
+Fonte: https://github.com/giuliano-macedo/geodata-br-states (arquivo geojson/br_states.json)
+Propriedade usada: SIGLA (sigla da UF).
+Uso: calcular fronteiras terrestres (ver dados/fronteiras_malha.csv e a seção 3a do notebook).
+Ressalva: fonte de terceiros; conferir contra a malha oficial do IBGE antes de publicar.
